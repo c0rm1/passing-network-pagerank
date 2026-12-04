@@ -1,0 +1,691 @@
+{
+  "passes": 45374,
+  "matches": 51,
+  "teams": 24,
+  "by_team": {
+    "Albania": {
+      "players": 19,
+      "iterations": 27,
+      "max_diff_vs_networkx": 8.744092404519566e-07,
+      "passes": 955
+    },
+    "Austria": {
+      "players": 18,
+      "iterations": 20,
+      "max_diff_vs_networkx": 3.3024128937020336e-07,
+      "passes": 1687
+    },
+    "Belgium": {
+      "players": 17,
+      "iterations": 28,
+      "max_diff_vs_networkx": 6.971773421071692e-07,
+      "passes": 1879
+    },
+    "Croatia": {
+      "players": 19,
+      "iterations": 20,
+      "max_diff_vs_networkx": 8.345240073287519e-07,
+      "passes": 1554
+    },
+    "Czech Republic": {
+      "players": 21,
+      "iterations": 23,
+      "max_diff_vs_networkx": 5.468225025839768e-07,
+      "passes": 827
+    },
+    "Denmark": {
+      "players": 19,
+      "iterations": 21,
+      "max_diff_vs_networkx": 3.827045665788509e-07,
+      "passes": 1993
+    },
+    "England": {
+      "players": 21,
+      "iterations": 24,
+      "max_diff_vs_networkx": 8.976701202645376e-07,
+      "passes": 3939
+    },
+    "France": {
+      "players": 18,
+      "iterations": 22,
+      "max_diff_vs_networkx": 2.790754648762661e-07,
+      "passes": 3031
+    },
+    "Georgia": {
+      "players": 20,
+      "iterations": 21,
+      "max_diff_vs_networkx": 4.526973950425006e-07,
+      "passes": 1128
+    },
+    "Germany": {
+      "players": 23,
+      "iterations": 24,
+      "max_diff_vs_networkx": 1.0834085864552812e-06,
+      "passes": 3006
+    },
+    "Hungary": {
+      "players": 20,
+      "iterations": 21,
+      "max_diff_vs_networkx": 5.913168738824748e-07,
+      "passes": 938
+    },
+    "Italy": {
+      "players": 21,
+      "iterations": 21,
+      "max_diff_vs_networkx": 5.289380149153811e-07,
+      "passes": 2171
+    },
+    "Netherlands": {
+      "players": 19,
+      "iterations": 20,
+      "max_diff_vs_networkx": 3.180821000203782e-07,
+      "passes": 2681
+    },
+    "Poland": {
+      "players": 22,
+      "iterations": 23,
+      "max_diff_vs_networkx": 9.958097109130648e-07,
+      "passes": 960
+    },
+    "Portugal": {
+      "players": 24,
+      "iterations": 47,
+      "max_diff_vs_networkx": 2.2026122972890194e-06,
+      "passes": 3400
+    },
+    "Romania": {
+      "players": 21,
+      "iterations": 23,
+      "max_diff_vs_networkx": 8.405947341666442e-07,
+      "passes": 994
+    },
+    "Scotland": {
+      "players": 18,
+      "iterations": 25,
+      "max_diff_vs_networkx": 7.484580603345226e-07,
+      "passes": 961
+    },
+    "Serbia": {
+      "players": 19,
+      "iterations": 22,
+      "max_diff_vs_networkx": 3.059218948997522e-07,
+      "passes": 1398
+    },
+    "Slovakia": {
+      "players": 20,
+      "iterations": 25,
+      "max_diff_vs_networkx": 1.0334062326700089e-06,
+      "passes": 1617
+    },
+    "Slovenia": {
+      "players": 17,
+      "iterations": 23,
+      "max_diff_vs_networkx": 8.000596840446184e-07,
+      "passes": 991
+    },
+    "Spain": {
+      "players": 25,
+      "iterations": 30,
+      "max_diff_vs_networkx": 5.952411602505592e-07,
+      "passes": 3808
+    },
+    "Switzerland": {
+      "players": 20,
+      "iterations": 20,
+      "max_diff_vs_networkx": 8.068202362043753e-07,
+      "passes": 2151
+    },
+    "Turkey": {
+      "players": 22,
+      "iterations": 21,
+      "max_diff_vs_networkx": 7.918640237275509e-07,
+      "passes": 2045
+    },
+    "Ukraine": {
+      "players": 23,
+      "iterations": 23,
+      "max_diff_vs_networkx": 4.694920714282125e-07,
+      "passes": 1260
+    }
+  },
+  "top_pagerank": [
+    {
+      "team": "Germany",
+      "player": "Toni Kroos",
+      "pr_share": 3.09,
+      "passes_received": 454,
+      "matches": 5
+    },
+    {
+      "team": "Ukraine",
+      "player": "Mykola Matvienko",
+      "pr_share": 2.939,
+      "passes_received": 199,
+      "matches": 3
+    },
+    {
+      "team": "Switzerland",
+      "player": "Granit Xhaka",
+      "pr_share": 2.911,
+      "passes_received": 343,
+      "matches": 5
+    },
+    {
+      "team": "Albania",
+      "player": "Kristjan Asllani",
+      "pr_share": 2.838,
+      "passes_received": 166,
+      "matches": 3
+    },
+    {
+      "team": "Poland",
+      "player": "Piotr Zieli\u0144ski",
+      "pr_share": 2.696,
+      "passes_received": 130,
+      "matches": 3
+    },
+    {
+      "team": "Ukraine",
+      "player": "Ilya Zabarnyi",
+      "pr_share": 2.575,
+      "passes_received": 175,
+      "matches": 3
+    },
+    {
+      "team": "Georgia",
+      "player": "Giorgi Kochorashvili",
+      "pr_share": 2.552,
+      "passes_received": 155,
+      "matches": 4
+    },
+    {
+      "team": "Slovakia",
+      "player": "Milan \u0160kriniar",
+      "pr_share": 2.484,
+      "passes_received": 236,
+      "matches": 4
+    },
+    {
+      "team": "Italy",
+      "player": "Giovanni Di Lorenzo",
+      "pr_share": 2.429,
+      "passes_received": 263,
+      "matches": 4
+    },
+    {
+      "team": "Slovakia",
+      "player": "Stanislav Lobotka",
+      "pr_share": 2.416,
+      "passes_received": 206,
+      "matches": 4
+    },
+    {
+      "team": "Germany",
+      "player": "Joshua Kimmich",
+      "pr_share": 2.41,
+      "passes_received": 341,
+      "matches": 5
+    },
+    {
+      "team": "Spain",
+      "player": "Fabi\u00e1n Ruiz",
+      "pr_share": 2.331,
+      "passes_received": 405,
+      "matches": 6
+    }
+  ],
+  "team_hubs": {
+    "Albania": {
+      "player": "Kristjan Asllani",
+      "pr_share": 2.838143083616446
+    },
+    "Austria": {
+      "player": "Nicolas Seiwald",
+      "pr_share": 1.8388361230115238
+    },
+    "Belgium": {
+      "player": "Kevin De Bruyne",
+      "pr_share": 1.90594224810441
+    },
+    "Croatia": {
+      "player": "Luka Modri\u0107",
+      "pr_share": 2.0385778470495346
+    },
+    "Czech Republic": {
+      "player": "Vladim\u00edr Coufal",
+      "pr_share": 2.2281833844762162
+    },
+    "Denmark": {
+      "player": "Pierre-Emile H\u00f8jbjerg",
+      "pr_share": 2.286435849536945
+    },
+    "England": {
+      "player": "Kyle Walker",
+      "pr_share": 2.314446935716925
+    },
+    "France": {
+      "player": "Theo Hern\u00e1ndez",
+      "pr_share": 1.9923941394597617
+    },
+    "Georgia": {
+      "player": "Giorgi Kochorashvili",
+      "pr_share": 2.551997110072847
+    },
+    "Germany": {
+      "player": "Toni Kroos",
+      "pr_share": 3.0898586692682395
+    },
+    "Hungary": {
+      "player": "Dominik Szoboszlai",
+      "pr_share": 2.2885741530588044
+    },
+    "Italy": {
+      "player": "Giovanni Di Lorenzo",
+      "pr_share": 2.4291178010027488
+    },
+    "Netherlands": {
+      "player": "Stefan de Vrij",
+      "pr_share": 2.1137259105073443
+    },
+    "Poland": {
+      "player": "Piotr Zieli\u0144ski",
+      "pr_share": 2.6956995098390526
+    },
+    "Portugal": {
+      "player": "R\u00faben Dias",
+      "pr_share": 2.017611699799003
+    },
+    "Romania": {
+      "player": "R\u0103zvan Marin",
+      "pr_share": 2.1847543783482237
+    },
+    "Scotland": {
+      "player": "Callum McGregor",
+      "pr_share": 1.6975136456755358
+    },
+    "Serbia": {
+      "player": "Milos Veljkovic",
+      "pr_share": 2.2444342377708466
+    },
+    "Slovakia": {
+      "player": "Milan \u0160kriniar",
+      "pr_share": 2.4842952102836664
+    },
+    "Slovenia": {
+      "player": "\u017dan Karni\u010dnik",
+      "pr_share": 1.9249581280336423
+    },
+    "Spain": {
+      "player": "Fabi\u00e1n Ruiz",
+      "pr_share": 2.331477678519263
+    },
+    "Switzerland": {
+      "player": "Granit Xhaka",
+      "pr_share": 2.9114695231170726
+    },
+    "Turkey": {
+      "player": "Ferdi Kadioglu",
+      "pr_share": 2.2198296704728455
+    },
+    "Ukraine": {
+      "player": "Mykola Matvienko",
+      "pr_share": 2.9387213241117647
+    }
+  },
+  "hub_not_authority": [
+    {
+      "team": "Ukraine",
+      "player": "Mykola Matvienko",
+      "hub": 0.656,
+      "authority": 0.442
+    },
+    {
+      "team": "Georgia",
+      "player": "Giorgi Mamardashvili",
+      "hub": 0.236,
+      "authority": 0.075
+    },
+    {
+      "team": "Romania",
+      "player": "Andrei Ratiu",
+      "hub": 0.368,
+      "authority": 0.216
+    },
+    {
+      "team": "Poland",
+      "player": "Jan Bednarek",
+      "hub": 0.339,
+      "authority": 0.204
+    },
+    {
+      "team": "Serbia",
+      "player": "Nikola Milenkovi\u0107",
+      "hub": 0.55,
+      "authority": 0.426
+    }
+  ],
+  "authority_not_hub": [
+    {
+      "team": "Ukraine",
+      "player": "Oleksandr Zinchenko",
+      "hub": 0.334,
+      "authority": 0.458
+    },
+    {
+      "team": "Romania",
+      "player": "Dennis Man",
+      "hub": 0.158,
+      "authority": 0.28
+    },
+    {
+      "team": "Ukraine",
+      "player": "Georgiy Sudakov",
+      "hub": 0.219,
+      "authority": 0.339
+    },
+    {
+      "team": "Ukraine",
+      "player": "Ilya Zabarnyi",
+      "hub": 0.379,
+      "authority": 0.499
+    },
+    {
+      "team": "Georgia",
+      "player": "Georges Mikautadze",
+      "hub": 0.185,
+      "authority": 0.301
+    }
+  ],
+  "concentration": [
+    {
+      "team": "Austria",
+      "pagerank_gini": 0.242,
+      "furthest_round": 1
+    },
+    {
+      "team": "Scotland",
+      "pagerank_gini": 0.278,
+      "furthest_round": 0
+    },
+    {
+      "team": "Belgium",
+      "pagerank_gini": 0.279,
+      "furthest_round": 1
+    },
+    {
+      "team": "Portugal",
+      "pagerank_gini": 0.292,
+      "furthest_round": 2
+    },
+    {
+      "team": "Slovenia",
+      "pagerank_gini": 0.311,
+      "furthest_round": 1
+    },
+    {
+      "team": "Czech Republic",
+      "pagerank_gini": 0.313,
+      "furthest_round": 0
+    },
+    {
+      "team": "Croatia",
+      "pagerank_gini": 0.333,
+      "furthest_round": 0
+    },
+    {
+      "team": "France",
+      "pagerank_gini": 0.339,
+      "furthest_round": 3
+    },
+    {
+      "team": "Netherlands",
+      "pagerank_gini": 0.344,
+      "furthest_round": 3
+    },
+    {
+      "team": "Spain",
+      "pagerank_gini": 0.345,
+      "furthest_round": 4
+    },
+    {
+      "team": "Albania",
+      "pagerank_gini": 0.348,
+      "furthest_round": 0
+    },
+    {
+      "team": "Serbia",
+      "pagerank_gini": 0.349,
+      "furthest_round": 0
+    },
+    {
+      "team": "Turkey",
+      "pagerank_gini": 0.354,
+      "furthest_round": 2
+    },
+    {
+      "team": "Georgia",
+      "pagerank_gini": 0.355,
+      "furthest_round": 1
+    },
+    {
+      "team": "Hungary",
+      "pagerank_gini": 0.356,
+      "furthest_round": 0
+    },
+    {
+      "team": "Romania",
+      "pagerank_gini": 0.359,
+      "furthest_round": 1
+    },
+    {
+      "team": "Italy",
+      "pagerank_gini": 0.364,
+      "furthest_round": 1
+    },
+    {
+      "team": "Denmark",
+      "pagerank_gini": 0.375,
+      "furthest_round": 1
+    },
+    {
+      "team": "Slovakia",
+      "pagerank_gini": 0.391,
+      "furthest_round": 1
+    },
+    {
+      "team": "Switzerland",
+      "pagerank_gini": 0.394,
+      "furthest_round": 2
+    },
+    {
+      "team": "Poland",
+      "pagerank_gini": 0.406,
+      "furthest_round": 0
+    },
+    {
+      "team": "England",
+      "pagerank_gini": 0.406,
+      "furthest_round": 4
+    },
+    {
+      "team": "Ukraine",
+      "pagerank_gini": 0.406,
+      "furthest_round": 0
+    },
+    {
+      "team": "Germany",
+      "pagerank_gini": 0.414,
+      "furthest_round": 2
+    }
+  ],
+  "gini_vs_round_corr": 0.15112916848803656,
+  "signature_combos": {
+    "Portugal": [
+      "Pepe>Nuno Mendes",
+      "Nuno Mendes>Pepe",
+      "R\u00faben Dias>Pepe"
+    ],
+    "Czech Republic": [
+      "Tom\u00e1\u0161 Hole\u0161>Vladim\u00edr Coufal",
+      "Robin Hran\u00e1\u010d>Ladislav Krej\u010d\u00ed",
+      "Ladislav Krej\u010d\u00ed>Robin Hran\u00e1\u010d"
+    ],
+    "Hungary": [
+      "Dominik Szoboszlai>Andr\u00e1s Sch\u00e4fer",
+      "Willi Orban>M\u00e1rton D\u00e1rdai",
+      "P\u00e9ter Gul\u00e1csi>M\u00e1rton D\u00e1rdai"
+    ],
+    "Switzerland": [
+      "Granit Xhaka>Michel Aebischer",
+      "Granit Xhaka>Manuel Akanji",
+      "Manuel Akanji>Fabian Sch\u00e4r"
+    ],
+    "England": [
+      "Kyle Walker>John Stones",
+      "John Stones>Kyle Walker",
+      "Marc Guehi>John Stones"
+    ],
+    "Serbia": [
+      "Nikola Milenkovi\u0107>Milos Veljkovic",
+      "Milos Veljkovic>Nikola Milenkovi\u0107",
+      "Strahinja Pavlovi\u0107>Nikola Milenkovi\u0107"
+    ],
+    "Slovenia": [
+      "\u017dan Karni\u010dnik>Adam Gnezda \u010cerin",
+      "\u017dan Karni\u010dnik>Petar Stojanovi\u0107",
+      "Adam Gnezda \u010cerin>\u017dan Karni\u010dnik"
+    ],
+    "Croatia": [
+      "Josip \u0160utalo>Marin Pongracic",
+      "Mateo Kova\u010di\u0107>Luka Modri\u0107",
+      "Josip \u0160utalo>Marcelo Brozovi\u0107"
+    ],
+    "Italy": [
+      "Riccardo Calafiori>Alessandro Bastoni",
+      "Jorginho>Giovanni Di Lorenzo",
+      "Alessandro Bastoni>Giovanni Di Lorenzo"
+    ],
+    "Spain": [
+      "Marc Cucurella>Aymeric Laporte",
+      "Robin Le Normand>Daniel Carvajal",
+      "Rodri>Fabi\u00e1n Ruiz"
+    ],
+    "Poland": [
+      "Jakub Piotr Kiwior>Nicola Zalewski",
+      "Piotr Zieli\u0144ski>Przemys\u0142aw Frankowski",
+      "Przemys\u0142aw Frankowski>Piotr Zieli\u0144ski"
+    ],
+    "France": [
+      "Theo Hern\u00e1ndez>Kylian Mbapp\u00e9",
+      "William Saliba>Aur\u00e9lien Tchouam\u00e9ni",
+      "William Saliba>Dayotchanculle Upamecano"
+    ],
+    "Austria": [
+      "Stefan Posch>Nicolas Seiwald",
+      "Kevin Danso>Stefan Posch",
+      "Nicolas Seiwald>Kevin Danso"
+    ],
+    "Georgia": [
+      "Lasha Dvali>Giorgi Kochorashvili",
+      "Lasha Dvali>Guram Kashia",
+      "Luka Lochoshvili>Lasha Dvali"
+    ],
+    "Turkey": [
+      "Ferdi Kadioglu>Kenan Yildiz",
+      "Abd\u00fclkerim Bardakc\u0131>Ferdi Kadioglu",
+      "Ferdi Kadioglu>Abd\u00fclkerim Bardakc\u0131"
+    ],
+    "Ukraine": [
+      "Mykola Matvienko>Oleksandr Zinchenko",
+      "Mykola Matvienko>Ilya Zabarnyi",
+      "Ilya Zabarnyi>Mykola Matvienko"
+    ],
+    "Romania": [
+      "Andrei Burc\u0103 Andonie>Radu Dragusin",
+      "Radu Dragusin>Andrei Burc\u0103 Andonie",
+      "Andrei Burc\u0103 Andonie>Nicusor Bancu"
+    ],
+    "Slovakia": [
+      "Milan \u0160kriniar>Denis Vavro",
+      "Denis Vavro>Milan \u0160kriniar",
+      "Stanislav Lobotka>Milan \u0160kriniar"
+    ],
+    "Netherlands": [
+      "Virgil van Dijk>Stefan de Vrij",
+      "Stefan de Vrij>Virgil van Dijk",
+      "Denzel Dumfries>Stefan de Vrij"
+    ],
+    "Belgium": [
+      "Jan Vertonghen>Wout Faes",
+      "Jan Vertonghen>Arthur Theate",
+      "Wout Faes>Jan Vertonghen"
+    ],
+    "Denmark": [
+      "Andreas Christensen>Jannik Vestergaard",
+      "Jannik Vestergaard>Andreas Christensen",
+      "Jannik Vestergaard>Pierre-Emile H\u00f8jbjerg"
+    ],
+    "Germany": [
+      "Joshua Kimmich>Antonio R\u00fcdiger",
+      "Antonio R\u00fcdiger>Joshua Kimmich",
+      "Jonathan Tah>Toni Kroos"
+    ],
+    "Scotland": [
+      "Grant Campbell Hanley>Billy Gilmour",
+      "Jack Hendry>Grant Campbell Hanley",
+      "Grant Campbell Hanley>Jack Hendry"
+    ],
+    "Albania": [
+      "Berat Djimsiti>Mario Mitaj",
+      "Mario Mitaj>Kristjan Asllani",
+      "Kristjan Asllani>Berat Djimsiti"
+    ]
+  },
+  "spain_rules": {
+    "possessions": 431,
+    "rules": [
+      {
+        "if": "Marc Cucurella>Daniel Olmo",
+        "then": "Daniel Olmo>Marc Cucurella",
+        "support": 0.026,
+        "confidence": 0.423,
+        "lift": 12.156
+      },
+      {
+        "if": "Daniel Olmo>Marc Cucurella",
+        "then": "Marc Cucurella>Daniel Olmo",
+        "support": 0.026,
+        "confidence": 0.733,
+        "lift": 12.156
+      },
+      {
+        "if": "Fabi\u00e1n Ruiz>Nico Williams",
+        "then": "Nico Williams>Fabi\u00e1n Ruiz",
+        "support": 0.044,
+        "confidence": 0.514,
+        "lift": 6.916
+      },
+      {
+        "if": "Nico Williams>Fabi\u00e1n Ruiz",
+        "then": "Fabi\u00e1n Ruiz>Nico Williams",
+        "support": 0.044,
+        "confidence": 0.594,
+        "lift": 6.916
+      },
+      {
+        "if": "Daniel Carvajal>Fabi\u00e1n Ruiz",
+        "then": "Fabi\u00e1n Ruiz>Daniel Carvajal",
+        "support": 0.03,
+        "confidence": 0.464,
+        "lift": 6.9
+      },
+      {
+        "if": "Fabi\u00e1n Ruiz>Daniel Carvajal",
+        "then": "Daniel Carvajal>Fabi\u00e1n Ruiz",
+        "support": 0.03,
+        "confidence": 0.448,
+        "lift": 6.9
+      }
+    ]
+  }
+}
